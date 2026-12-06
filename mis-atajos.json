@@ -1152,9 +1152,18 @@
         "id": "android-emulador-8",
         "kind": "command",
         "keys": [
-          "adb emu fold / adb emu unfold"
+          "adb emu fold"
         ],
-        "description": "Plegar (pantalla exterior) / desplegar",
+        "description": "Plegar (pantalla exterior)",
+        "tags": "plegable"
+      },
+      {
+        "id": "android-emulador-8b",
+        "kind": "command",
+        "keys": [
+          "adb emu unfold"
+        ],
+        "description": "Desplegar",
         "tags": "plegable"
       },
       {
@@ -1203,9 +1212,19 @@
         "id": "android-adb-2",
         "kind": "command",
         "keys": [
-          "adb -e … / adb -d …"
+          "adb -e {{comando}}"
         ],
-        "description": "-e = emulador, -d = móvil real por USB"
+        "description": "Mandar el comando al emulador",
+        "tags": "emulador"
+      },
+      {
+        "id": "android-adb-2b",
+        "kind": "command",
+        "keys": [
+          "adb -d {{comando}}"
+        ],
+        "description": "Mandar el comando al móvil real por USB",
+        "tags": "usb dispositivo"
       },
       {
         "id": "android-adb-3",
