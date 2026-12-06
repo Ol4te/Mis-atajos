@@ -88,7 +88,7 @@
         "id": "vim-saltos-linea-1",
         "keys": [
           "f",
-          "<letra>"
+          "{{letra}}"
         ],
         "description": "Salta A la letra indicada en la línea (fe = a la próxima 'e')",
         "tags": "buscar caracter letra"
@@ -97,7 +97,7 @@
         "id": "vim-saltos-linea-2",
         "keys": [
           "t",
-          "<letra>"
+          "{{letra}}"
         ],
         "description": "Salta HASTA justo antes de la letra",
         "tags": "buscar caracter letra"
@@ -220,7 +220,7 @@
         "keys": [
           "d",
           "f",
-          "<car>"
+          "{{car}}"
         ],
         "description": "Borra hasta el carácter incluido: df( df, df= df{"
       },
@@ -229,7 +229,7 @@
         "keys": [
           "d",
           "t",
-          "<car>"
+          "{{car}}"
         ],
         "description": "Borra hasta justo antes del carácter: dt,"
       },
@@ -316,7 +316,7 @@
         "id": "vim-cambiar-8",
         "keys": [
           "r",
-          "<car>"
+          "{{car}}"
         ],
         "description": "Reemplaza solo la letra bajo el cursor sin entrar en insertar (botar → votar: rv)"
       }
@@ -697,7 +697,7 @@
       {
         "id": "tmux-ventanas-6",
         "keys": [
-          "tmux new-window -n emu 'emulator -avd Medium_Phone'"
+          "tmux new-window -n {{emu}} 'emulator -avd {{Medium_Phone}}'"
         ],
         "description": "Abrir el emulador Android en una ventana tmux llamada emu",
         "tags": "abrir nueva android"
@@ -747,7 +747,7 @@
       {
         "id": "tmux-sesiones-5",
         "keys": [
-          "tmux new -s nombre-proyecto"
+          "tmux new -s {{nombre-proyecto}}"
         ],
         "description": "Crear una sesión nueva con nombre propio (las otras siguen corriendo)",
         "tags": "nueva crear abrir proyecto nombre"
@@ -755,7 +755,7 @@
       {
         "id": "tmux-sesiones-6",
         "keys": [
-          "tmux new -s nombre-proyecto -c ~/ruta/a/tu/proyecto"
+          "tmux new -s {{nombre-proyecto}} -c {{~/ruta/a/tu/proyecto}}"
         ],
         "description": "Crear la sesión arrancando ya en la carpeta del proyecto (-c = carpeta)",
         "tags": "nueva crear abrir proyecto nombre carpeta directorio ruta"
@@ -780,7 +780,7 @@
       {
         "id": "term-proyectos-2",
         "keys": [
-          "npm create vite@latest NOMBRE_PROYECTO -- --template vanilla-ts"
+          "npm create vite@latest {{NOMBRE_PROYECTO}} -- --template vanilla-ts"
         ],
         "description": "Crear proyecto Vite con TypeScript",
         "tags": "nuevo proyecto"
@@ -788,7 +788,7 @@
       {
         "id": "term-proyectos-3",
         "keys": [
-          "cd Carpeta_Proyecto && npm run dev"
+          "cd {{Carpeta_Proyecto}} && npm run dev"
         ],
         "description": "Entrar al proyecto y arrancar el servidor de desarrollo",
         "tags": "servidor arrancar"
@@ -812,14 +812,14 @@
       {
         "id": "term-finder-2",
         "keys": [
-          "open -R archivo"
+          "open -R {{archivo}}"
         ],
         "description": "Mostrar el archivo seleccionado en Finder"
       },
       {
         "id": "term-finder-3",
         "keys": [
-          "open archivo.pdf"
+          "open {{archivo.pdf}}"
         ],
         "description": "Abrir un archivo con su app por defecto"
       },
@@ -864,7 +864,7 @@
       {
         "id": "term-discos-2",
         "keys": [
-          "cd \"/Volumes/Extreme SSD\""
+          "cd \"{{/Volumes/Extreme SSD}}\""
         ],
         "description": "Entrar a un disco (comillas si hay espacios; Tab autocompleta)"
       },
@@ -878,16 +878,40 @@
       {
         "id": "term-discos-4",
         "keys": [
-          "7zz x archivo.7z"
+          "7zz x {{archivo.7z}}"
         ],
         "description": "Descomprimir (pide contraseña si está cifrado)"
       },
       {
         "id": "term-discos-5",
         "keys": [
-          "7zz x archivo.7z -o\"/Volumes/MiBoveda\""
+          "7zz x {{archivo.7z}} -o\"{{/Volumes/MiBoveda}}\""
         ],
         "description": "Descomprimir en otra carpeta (sin espacio tras -o)"
+      }
+    ]
+  },
+  {
+    "id": "git-clonar",
+    "name": "Git · Clonar y submódulos",
+    "color": "#f05033",
+    "tags": "git github repositorio repo clonar descargar",
+    "shortcuts": [
+      {
+        "id": "git-clonar-1",
+        "keys": [
+          "git clone --recurse-submodules {{https://github.com/Ol4te/cheatsheet.git}}"
+        ],
+        "description": "Clonar un repositorio junto con sus submódulos (p. ej. la cheatsheet con la carpeta mis-atajos/)",
+        "tags": "copiar proyecto submodulo otro mac"
+      },
+      {
+        "id": "git-clonar-2",
+        "keys": [
+          "git submodule update --init --recursive"
+        ],
+        "description": "Si ya clonaste sin --recurse-submodules: descarga los submódulos que faltan (no hace falta volver a clonar)",
+        "tags": "submodulo vacio carpeta descargar arreglar"
       }
     ]
   },
@@ -1041,7 +1065,7 @@
       {
         "id": "android-emulador-2",
         "keys": [
-          "emulator -avd Medium_Phone"
+          "emulator -avd {{Medium_Phone}}"
         ],
         "description": "Arrancar con ventana",
         "tags": "abrir nuevo ventana"
@@ -1049,7 +1073,7 @@
       {
         "id": "android-emulador-3",
         "keys": [
-          "emulator -avd Pixel_9_Pro_Fold > /dev/null 2>&1 &"
+          "emulator -avd {{Pixel_9_Pro_Fold}} > /dev/null 2>&1 &"
         ],
         "description": "Arrancar el plegable en segundo plano",
         "tags": "abrir nuevo plegable fold segundo plano"
@@ -1057,7 +1081,7 @@
       {
         "id": "android-emulador-4",
         "keys": [
-          "emulator -avd Medium_Phone -no-snapshot-save -no-boot-anim -gpu host -memory 4096"
+          "emulator -avd {{Medium_Phone}} -no-snapshot-save -no-boot-anim -gpu host -memory 4096"
         ],
         "description": "Arranque rápido usando la GPU del Mac",
         "tags": "abrir nuevo rapido gpu"
@@ -1065,7 +1089,7 @@
       {
         "id": "android-emulador-5",
         "keys": [
-          "emulator -avd Medium_Phone -no-window"
+          "emulator -avd {{Medium_Phone}} -no-window"
         ],
         "description": "Arrancar sin ventana",
         "tags": "abrir oculto"
@@ -1073,7 +1097,7 @@
       {
         "id": "android-emulador-6",
         "keys": [
-          "emulator -avd Medium_Phone -wipe-data"
+          "emulator -avd {{Medium_Phone}} -wipe-data"
         ],
         "description": "Arrancar de fábrica",
         "tags": "abrir reset fabrica borrar datos"
@@ -1142,28 +1166,28 @@
       {
         "id": "android-adb-3",
         "keys": [
-          "adb -s <serial> …"
+          "adb -s {{serial}} …"
         ],
         "description": "Elegir un dispositivo concreto"
       },
       {
         "id": "android-adb-4",
         "keys": [
-          "adb install -r app.apk"
+          "adb install -r {{app.apk}}"
         ],
         "description": "Instalar / actualizar manteniendo datos"
       },
       {
         "id": "android-adb-5",
         "keys": [
-          "adb uninstall <paquete>"
+          "adb uninstall {{paquete}}"
         ],
         "description": "Desinstalar (borra datos)"
       },
       {
         "id": "android-adb-6",
         "keys": [
-          "adb shell monkey -p <paquete> -c android.intent.category.LAUNCHER 1"
+          "adb shell monkey -p {{paquete}} -c android.intent.category.LAUNCHER 1"
         ],
         "description": "Abrir la app como desde el icono",
         "tags": "abrir app"
@@ -1171,7 +1195,7 @@
       {
         "id": "android-adb-7",
         "keys": [
-          "adb shell am force-stop <paquete>"
+          "adb shell am force-stop {{paquete}}"
         ],
         "description": "Cerrar la app",
         "tags": "cerrar app"
@@ -1179,7 +1203,7 @@
       {
         "id": "android-adb-8",
         "keys": [
-          "adb exec-out screencap -p > captura.png"
+          "adb exec-out screencap -p > {{captura.png}}"
         ],
         "description": "Captura de pantalla",
         "tags": "screenshot"
@@ -1187,14 +1211,14 @@
       {
         "id": "android-adb-9",
         "keys": [
-          "adb shell screenrecord /sdcard/video.mp4"
+          "adb shell screenrecord {{/sdcard/video.mp4}}"
         ],
         "description": "Grabar vídeo (luego adb pull /sdcard/video.mp4 .)"
       },
       {
         "id": "android-adb-10",
         "keys": [
-          "adb logcat | grep -i <texto>"
+          "adb logcat | grep -i {{texto}}"
         ],
         "description": "Logs filtrados (adb logcat -c los limpia)",
         "tags": "logs depurar debug"
@@ -1202,21 +1226,21 @@
       {
         "id": "android-adb-11",
         "keys": [
-          "adb shell run-as <paquete> cat files/engine.log"
+          "adb shell run-as {{paquete}} cat {{files/engine.log}}"
         ],
         "description": "Leer archivos internos de una app debug"
       },
       {
         "id": "android-adb-12",
         "keys": [
-          "adb push <archivo> /sdcard/Download/"
+          "adb push {{archivo}} /sdcard/Download/"
         ],
         "description": "Enviar archivo al móvil (adb pull <ruta> . para traerlo)"
       },
       {
         "id": "android-adb-13",
         "keys": [
-          "adb shell input tap X Y"
+          "adb shell input tap {{X}} {{Y}}"
         ],
         "description": "Simular toque (también swipe y keyevent KEYCODE_BACK)",
         "tags": "pulsar click"
@@ -1231,7 +1255,7 @@
       {
         "id": "android-adb-15",
         "keys": [
-          "adb pair IP:PUERTO && adb connect IP:PUERTO"
+          "adb pair {{IP:PUERTO}} && adb connect {{IP:PUERTO}}"
         ],
         "description": "Depuración por Wi-Fi",
         "tags": "wifi inalambrico conectar"
@@ -1262,7 +1286,7 @@
       {
         "id": "ios-simctl-3",
         "keys": [
-          "xcrun simctl boot \"iPhone 17 Pro\" && open -a Simulator"
+          "xcrun simctl boot \"{{iPhone 17 Pro}}\" && open -a Simulator"
         ],
         "description": "Arrancar y mostrar la ventana",
         "tags": "abrir ventana"
@@ -1270,14 +1294,14 @@
       {
         "id": "ios-simctl-4",
         "keys": [
-          "xcrun simctl install booted MyApp.app"
+          "xcrun simctl install booted {{MyApp.app}}"
         ],
         "description": "Instalar app (booted = el encendido)"
       },
       {
         "id": "ios-simctl-5",
         "keys": [
-          "xcrun simctl launch booted com.me.myapp"
+          "xcrun simctl launch booted {{com.me.myapp}}"
         ],
         "description": "Abrir la app",
         "tags": "abrir app"
@@ -1285,7 +1309,7 @@
       {
         "id": "ios-simctl-6",
         "keys": [
-          "xcrun simctl io booted screenshot captura.png"
+          "xcrun simctl io booted screenshot {{captura.png}}"
         ],
         "description": "Captura de pantalla"
       },
@@ -1378,7 +1402,7 @@
       {
         "id": "cc-comandos-9",
         "keys": [
-          "! comando"
+          "! {{comando}}"
         ],
         "description": "Ejecutar tú mismo un comando de consola dentro de la sesión"
       },
