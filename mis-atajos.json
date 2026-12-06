@@ -1,0 +1,1395 @@
+[
+  {
+    "id": "vim-movimiento",
+    "name": "LazyVim / Vim · Moverse por el texto",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor mover cursor ir",
+    "shortcuts": [
+      {
+        "id": "vim-movimiento-1",
+        "keys": [
+          "h",
+          "j",
+          "k",
+          "l"
+        ],
+        "description": "Izquierda / abajo / arriba / derecha",
+        "tags": "flechas"
+      },
+      {
+        "id": "vim-movimiento-2",
+        "keys": [
+          "w"
+        ],
+        "description": "Inicio de la palabra siguiente (acepta número delante: 3w)"
+      },
+      {
+        "id": "vim-movimiento-3",
+        "keys": [
+          "b"
+        ],
+        "description": "Inicio de la palabra anterior"
+      },
+      {
+        "id": "vim-movimiento-4",
+        "keys": [
+          "e"
+        ],
+        "description": "Final de la palabra actual / siguiente"
+      },
+      {
+        "id": "vim-movimiento-5",
+        "keys": [
+          "ge"
+        ],
+        "description": "Final de la palabra anterior"
+      },
+      {
+        "id": "vim-movimiento-6",
+        "keys": [
+          "W"
+        ],
+        "description": "Palabra siguiente contando solo espacios (salta foo.bar() entero)"
+      },
+      {
+        "id": "vim-movimiento-7",
+        "keys": [
+          "B"
+        ],
+        "description": "Palabra anterior contando solo espacios"
+      },
+      {
+        "id": "vim-movimiento-8",
+        "keys": [
+          "gg"
+        ],
+        "description": "Inicio del archivo",
+        "tags": "principio documento"
+      },
+      {
+        "id": "vim-movimiento-9",
+        "keys": [
+          "G"
+        ],
+        "description": "Final del archivo",
+        "tags": "fin documento"
+      }
+    ]
+  },
+  {
+    "id": "vim-saltos-linea",
+    "name": "LazyVim / Vim · Saltar dentro de la línea",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor",
+    "shortcuts": [
+      {
+        "id": "vim-saltos-linea-1",
+        "keys": [
+          "f",
+          "<letra>"
+        ],
+        "description": "Salta A la letra indicada en la línea (fe = a la próxima 'e')",
+        "tags": "buscar caracter letra"
+      },
+      {
+        "id": "vim-saltos-linea-2",
+        "keys": [
+          "t",
+          "<letra>"
+        ],
+        "description": "Salta HASTA justo antes de la letra",
+        "tags": "buscar caracter letra"
+      },
+      {
+        "id": "vim-saltos-linea-3",
+        "keys": [
+          "f",
+          "(",
+          "c",
+          "f",
+          ")"
+        ],
+        "description": "Ponte en el '(' y borra hasta ')' incluido, quedando en modo insertar — Nota: Más directo: ci( o ca( desde cualquier punto dentro del paréntesis",
+        "tags": "parentesis"
+      }
+    ]
+  },
+  {
+    "id": "vim-insertar",
+    "name": "LazyVim / Vim · Insertar líneas",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor",
+    "shortcuts": [
+      {
+        "id": "vim-insertar-1",
+        "keys": [
+          "o"
+        ],
+        "description": "Nueva línea debajo y modo insertar",
+        "tags": "abrir nueva linea añadir"
+      },
+      {
+        "id": "vim-insertar-2",
+        "keys": [
+          "O"
+        ],
+        "description": "Nueva línea encima y modo insertar",
+        "tags": "abrir nueva linea añadir"
+      }
+    ]
+  },
+  {
+    "id": "vim-borrar",
+    "name": "LazyVim / Vim · Borrar (d = delete)",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor eliminar quitar cortar",
+    "shortcuts": [
+      {
+        "id": "vim-borrar-1",
+        "keys": [
+          "d",
+          "i",
+          "w"
+        ],
+        "description": "Borra la palabra bajo el cursor (inner word)"
+      },
+      {
+        "id": "vim-borrar-2",
+        "keys": [
+          "d",
+          "a",
+          "w"
+        ],
+        "description": "Borra la palabra + el espacio de al lado (around word)"
+      },
+      {
+        "id": "vim-borrar-3",
+        "keys": [
+          "d",
+          "w"
+        ],
+        "description": "Borra desde el cursor hasta el inicio de la palabra siguiente"
+      },
+      {
+        "id": "vim-borrar-4",
+        "keys": [
+          "d",
+          "b"
+        ],
+        "description": "Borra desde el cursor hacia atrás hasta el inicio de la palabra"
+      },
+      {
+        "id": "vim-borrar-5",
+        "keys": [
+          "d",
+          "e"
+        ],
+        "description": "Borra hasta el final de la palabra"
+      },
+      {
+        "id": "vim-borrar-6",
+        "keys": [
+          "d",
+          "W"
+        ],
+        "description": "Borra hasta la siguiente palabra contando solo espacios (incluye signos pegados)"
+      },
+      {
+        "id": "vim-borrar-7",
+        "keys": [
+          "d",
+          "2",
+          "w"
+        ],
+        "description": "Borra dos palabras"
+      },
+      {
+        "id": "vim-borrar-8",
+        "keys": [
+          "d",
+          "$"
+        ],
+        "description": "Borra hasta el final de la línea"
+      },
+      {
+        "id": "vim-borrar-9",
+        "keys": [
+          "d",
+          "f",
+          "<car>"
+        ],
+        "description": "Borra hasta el carácter incluido: df( df, df= df{"
+      },
+      {
+        "id": "vim-borrar-10",
+        "keys": [
+          "d",
+          "t",
+          "<car>"
+        ],
+        "description": "Borra hasta justo antes del carácter: dt,"
+      },
+      {
+        "id": "vim-borrar-11",
+        "keys": [
+          "gg",
+          "V",
+          "G",
+          "d"
+        ],
+        "description": "Borra todo el archivo — Nota: Versión corta: ggdG"
+      }
+    ]
+  },
+  {
+    "id": "vim-cambiar",
+    "name": "LazyVim / Vim · Cambiar (c = change: borra y entra en insertar)",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor reemplazar sustituir editar",
+    "shortcuts": [
+      {
+        "id": "vim-cambiar-1",
+        "keys": [
+          "c",
+          "i",
+          "w"
+        ],
+        "description": "Cambia la palabra actual entera"
+      },
+      {
+        "id": "vim-cambiar-2",
+        "keys": [
+          "c",
+          "a",
+          "w"
+        ],
+        "description": "Cambia la palabra + el espacio"
+      },
+      {
+        "id": "vim-cambiar-3",
+        "keys": [
+          "c",
+          "w"
+        ],
+        "description": "Cambia desde el cursor hasta el final de la palabra"
+      },
+      {
+        "id": "vim-cambiar-4",
+        "keys": [
+          "c",
+          "W"
+        ],
+        "description": "Cambia hasta el final de la palabra contando solo espacios (nombre de variable con puntos, etc.)"
+      },
+      {
+        "id": "vim-cambiar-5",
+        "keys": [
+          "c",
+          "c"
+        ],
+        "description": "Cambia la línea entera"
+      },
+      {
+        "id": "vim-cambiar-6",
+        "keys": [
+          "c",
+          "i",
+          "\""
+        ],
+        "description": "Cambia el texto entre comillas sin borrarlas (\"Porto\" → \"España\")"
+      },
+      {
+        "id": "vim-cambiar-7",
+        "keys": [
+          "c",
+          "t",
+          ")"
+        ],
+        "description": "Cambia hasta justo antes de ')'"
+      },
+      {
+        "id": "vim-cambiar-8",
+        "keys": [
+          "r",
+          "<car>"
+        ],
+        "description": "Reemplaza solo la letra bajo el cursor sin entrar en insertar (botar → votar: rv)"
+      }
+    ]
+  },
+  {
+    "id": "lazy-buscar",
+    "name": "LazyVim / Vim · Buscar (picker)",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor picker telescope fzf",
+    "shortcuts": [
+      {
+        "id": "lazy-buscar-1",
+        "keys": [
+          "Space",
+          "f",
+          "f"
+        ],
+        "description": "Buscar archivo por nombre (en la raíz del proyecto)"
+      },
+      {
+        "id": "lazy-buscar-2",
+        "keys": [
+          "Space",
+          "s",
+          "g"
+        ],
+        "description": "Buscar texto, clases o fragmentos de código en el proyecto (grep)"
+      },
+      {
+        "id": "lazy-buscar-3",
+        "keys": [
+          "Space",
+          "s",
+          "G"
+        ],
+        "description": "Igual que s g pero en la carpeta actual en vez de la raíz"
+      },
+      {
+        "id": "lazy-buscar-4",
+        "keys": [
+          "Space",
+          "s",
+          "w"
+        ],
+        "description": "Buscar la palabra que está bajo el cursor"
+      },
+      {
+        "id": "lazy-buscar-5",
+        "keys": [
+          "Space",
+          "e"
+        ],
+        "description": "Explorador de archivos",
+        "tags": "arbol carpetas neo-tree abrir"
+      }
+    ]
+  },
+  {
+    "id": "lazy-ventanas",
+    "name": "LazyVim / Vim · Paneles y buffers",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor ventana ventanas split dividir",
+    "shortcuts": [
+      {
+        "id": "lazy-ventanas-1",
+        "keys": [
+          "Ctrl+h",
+          "/",
+          "Ctrl+j",
+          "/",
+          "Ctrl+k",
+          "/",
+          "Ctrl+l"
+        ],
+        "description": "Moverse entre paneles (splits)",
+        "tags": "navegar ir"
+      },
+      {
+        "id": "lazy-ventanas-2",
+        "keys": [
+          "Shift+h",
+          "/",
+          "Shift+l"
+        ],
+        "description": "Buffer (archivo abierto) anterior / siguiente",
+        "tags": "pestañas tabs cambiar archivo"
+      },
+      {
+        "id": "lazy-ventanas-3",
+        "keys": [
+          "Ctrl+w",
+          "q"
+        ],
+        "description": "Cerrar el panel actual (window quit)",
+        "tags": "split"
+      },
+      {
+        "id": "lazy-ventanas-4",
+        "keys": [
+          "Space",
+          "-"
+        ],
+        "description": "Split horizontal: nueva ventana debajo",
+        "tags": "abrir nueva horizontal abajo"
+      },
+      {
+        "id": "lazy-ventanas-5",
+        "keys": [
+          "Space",
+          "|"
+        ],
+        "description": "Split vertical: nueva ventana a la derecha",
+        "tags": "abrir nueva vertical derecha"
+      }
+    ]
+  },
+  {
+    "id": "lazy-diagnosticos",
+    "name": "LazyVim / Vim · Errores y diagnósticos",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor error warning aviso lsp problema fallo",
+    "shortcuts": [
+      {
+        "id": "lazy-diagnosticos-1",
+        "keys": [
+          "]",
+          "d",
+          "/",
+          "[",
+          "d"
+        ],
+        "description": "Diagnóstico siguiente / anterior (equivale a F2 de IntelliJ)"
+      },
+      {
+        "id": "lazy-diagnosticos-2",
+        "keys": [
+          "]",
+          "e",
+          "/",
+          "[",
+          "e"
+        ],
+        "description": "Solo errores: siguiente / anterior"
+      },
+      {
+        "id": "lazy-diagnosticos-3",
+        "keys": [
+          "]",
+          "w",
+          "/",
+          "[",
+          "w"
+        ],
+        "description": "Solo warnings: siguiente / anterior"
+      },
+      {
+        "id": "lazy-diagnosticos-4",
+        "keys": [
+          "Space",
+          "c",
+          "d"
+        ],
+        "description": "Ver el diagnóstico de la línea actual en ventana flotante — Nota: Solo aparece si esa línea tiene un error/warning"
+      },
+      {
+        "id": "lazy-diagnosticos-5",
+        "keys": [
+          "Space",
+          "x",
+          "x"
+        ],
+        "description": "Lista de diagnósticos de todo el proyecto (Trouble)"
+      },
+      {
+        "id": "lazy-diagnosticos-6",
+        "keys": [
+          "Space",
+          "x",
+          "X"
+        ],
+        "description": "Lista de diagnósticos solo del buffer actual (abrir/cerrar)"
+      },
+      {
+        "id": "lazy-diagnosticos-7",
+        "keys": [
+          "Space",
+          "c",
+          "Y"
+        ],
+        "description": "Copiar errores como texto (personalizado)"
+      },
+      {
+        "id": "lazy-diagnosticos-8",
+        "keys": [
+          "Space",
+          "n"
+        ],
+        "description": "Historial de notificaciones / errores de Neovim"
+      }
+    ]
+  },
+  {
+    "id": "lazy-terminal",
+    "name": "LazyVim / Vim · Terminal flotante",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor consola shell terminal",
+    "shortcuts": [
+      {
+        "id": "lazy-terminal-1",
+        "keys": [
+          "Space",
+          "f",
+          "t"
+        ],
+        "description": "Abrir terminal flotante — Nota: Pendiente: remapear la salida",
+        "tags": "abrir ventana flotante"
+      },
+      {
+        "id": "lazy-terminal-2",
+        "keys": [
+          ":hide"
+        ],
+        "description": "Esconde la terminal pero el proceso sigue vivo",
+        "tags": "ocultar cerrar segundo plano"
+      },
+      {
+        "id": "lazy-terminal-3",
+        "keys": [
+          "exit"
+        ],
+        "description": "Cierra la terminal y su proceso",
+        "tags": "salir cerrar"
+      }
+    ]
+  },
+  {
+    "id": "lazy-config",
+    "name": "LazyVim / Vim · Guardar y configuración",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor",
+    "shortcuts": [
+      {
+        "id": "lazy-config-1",
+        "keys": [
+          "Ctrl+s"
+        ],
+        "description": "Guardar sin salir (funciona también en modo insertar)"
+      },
+      {
+        "id": "lazy-config-2",
+        "keys": [
+          "Space",
+          "f",
+          "c"
+        ],
+        "description": "Buscar archivos de configuración (p. ej. keymaps)",
+        "tags": "config ajustes keymaps"
+      },
+      {
+        "id": "lazy-config-3",
+        "keys": [
+          ":source %"
+        ],
+        "description": "Recargar el archivo actual (% = este archivo)",
+        "tags": "recargar reload config"
+      }
+    ]
+  },
+  {
+    "id": "lazy-sesiones",
+    "name": "LazyVim / Vim · Sesiones",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor restaurar recuperar",
+    "shortcuts": [
+      {
+        "id": "lazy-sesiones-1",
+        "keys": [
+          ":qa"
+        ],
+        "description": "Salir de todo guardando la sesión"
+      },
+      {
+        "id": "lazy-sesiones-2",
+        "keys": [
+          "Space",
+          "q",
+          "s"
+        ],
+        "description": "Restaurar la sesión de la carpeta actual"
+      },
+      {
+        "id": "lazy-sesiones-3",
+        "keys": [
+          "Space",
+          "q",
+          "l"
+        ],
+        "description": "Restaurar la última sesión abierta"
+      },
+      {
+        "id": "lazy-sesiones-4",
+        "keys": [
+          "Space",
+          "q",
+          "S"
+        ],
+        "description": "Elegir sesión de una lista"
+      },
+      {
+        "id": "lazy-sesiones-5",
+        "keys": [
+          "Space",
+          "q",
+          "d"
+        ],
+        "description": "No guardar la sesión actual al salir"
+      }
+    ]
+  },
+  {
+    "id": "tmux-ventanas",
+    "name": "tmux · Ventanas",
+    "color": "#3b82f6",
+    "icon": "icons/tmux.png",
+    "tags": "tmux multiplexor terminal",
+    "shortcuts": [
+      {
+        "id": "tmux-ventanas-1",
+        "keys": [
+          "Ctrl+b",
+          "c"
+        ],
+        "description": "Crear ventana nueva",
+        "tags": "abrir nueva"
+      },
+      {
+        "id": "tmux-ventanas-2",
+        "keys": [
+          "Ctrl+b",
+          "0…9"
+        ],
+        "description": "Ir a la ventana por número",
+        "tags": "cambiar ir"
+      },
+      {
+        "id": "tmux-ventanas-3",
+        "keys": [
+          "Ctrl+b",
+          "n"
+        ],
+        "description": "Ventana siguiente",
+        "tags": "cambiar ir"
+      },
+      {
+        "id": "tmux-ventanas-4",
+        "keys": [
+          "Ctrl+b",
+          "!"
+        ],
+        "description": "Convertir el panel actual en una ventana propia",
+        "tags": "panel separar"
+      },
+      {
+        "id": "tmux-ventanas-5",
+        "keys": [
+          "tmux new-window"
+        ],
+        "description": "Crear ventana desde la consola",
+        "tags": "abrir nueva"
+      },
+      {
+        "id": "tmux-ventanas-6",
+        "keys": [
+          "tmux new-window -n emu 'emulator -avd Medium_Phone'"
+        ],
+        "description": "Abrir el emulador Android en una ventana tmux llamada emu",
+        "tags": "abrir nueva android"
+      }
+    ]
+  },
+  {
+    "id": "tmux-sesiones",
+    "name": "tmux · Sesiones",
+    "color": "#3b82f6",
+    "icon": "icons/tmux.png",
+    "tags": "tmux multiplexor terminal",
+    "shortcuts": [
+      {
+        "id": "tmux-sesiones-1",
+        "keys": [
+          "Ctrl+b",
+          "d"
+        ],
+        "description": "Salir de la sesión dejándola viva (detach)",
+        "tags": "salir desconectar segundo plano"
+      },
+      {
+        "id": "tmux-sesiones-2",
+        "keys": [
+          "tmux attach"
+        ],
+        "description": "Volver a entrar en la sesión",
+        "tags": "reconectar volver abrir"
+      },
+      {
+        "id": "tmux-sesiones-3",
+        "keys": [
+          "Ctrl+b",
+          "$"
+        ],
+        "description": "Renombrar la sesión"
+      },
+      {
+        "id": "tmux-sesiones-4",
+        "keys": [
+          "tmux show-options -g"
+        ],
+        "description": "Ver las opciones globales",
+        "tags": "config ajustes"
+      },
+      {
+        "id": "tmux-sesiones-5",
+        "keys": [
+          "tmux new -s nombre-proyecto"
+        ],
+        "description": "Crear una sesión nueva con nombre propio (las otras siguen corriendo)",
+        "tags": "nueva crear abrir proyecto nombre"
+      },
+      {
+        "id": "tmux-sesiones-6",
+        "keys": [
+          "tmux new -s nombre-proyecto -c ~/ruta/a/tu/proyecto"
+        ],
+        "description": "Crear la sesión arrancando ya en la carpeta del proyecto (-c = carpeta)",
+        "tags": "nueva crear abrir proyecto nombre carpeta directorio ruta"
+      }
+    ]
+  },
+  {
+    "id": "term-proyectos",
+    "name": "Terminal (Mac) · Proyectos npm / Vite",
+    "color": "#a855f7",
+    "icon": "icons/terminal.png",
+    "tags": "terminal consola shell zsh mac comando node javascript typescript proyecto",
+    "shortcuts": [
+      {
+        "id": "term-proyectos-1",
+        "keys": [
+          "npm init -y"
+        ],
+        "description": "Crear package.json en la carpeta actual (-y salta las preguntas)",
+        "tags": "nuevo proyecto"
+      },
+      {
+        "id": "term-proyectos-2",
+        "keys": [
+          "npm create vite@latest NOMBRE_PROYECTO -- --template vanilla-ts"
+        ],
+        "description": "Crear proyecto Vite con TypeScript",
+        "tags": "nuevo proyecto"
+      },
+      {
+        "id": "term-proyectos-3",
+        "keys": [
+          "cd Carpeta_Proyecto && npm run dev"
+        ],
+        "description": "Entrar al proyecto y arrancar el servidor de desarrollo",
+        "tags": "servidor arrancar"
+      }
+    ]
+  },
+  {
+    "id": "term-finder",
+    "name": "Terminal (Mac) · Carpetas y Finder",
+    "color": "#a855f7",
+    "icon": "icons/terminal.png",
+    "tags": "terminal consola shell zsh mac comando abrir carpeta archivos",
+    "shortcuts": [
+      {
+        "id": "term-finder-1",
+        "keys": [
+          "open ."
+        ],
+        "description": "Abrir la carpeta actual en Finder (open Carpeta para otra)"
+      },
+      {
+        "id": "term-finder-2",
+        "keys": [
+          "open -R archivo"
+        ],
+        "description": "Mostrar el archivo seleccionado en Finder"
+      },
+      {
+        "id": "term-finder-3",
+        "keys": [
+          "open archivo.pdf"
+        ],
+        "description": "Abrir un archivo con su app por defecto"
+      },
+      {
+        "id": "term-finder-4",
+        "keys": [
+          "open -a Preview *.(jpg|jpeg|png|gif|webp|heic|JPG|JPEG|PNG|HEIC)(N)"
+        ],
+        "description": "Abrir todas las imágenes en Vista Previa (-a = elegir app; (N) = no falla si falta un formato)"
+      },
+      {
+        "id": "term-finder-5",
+        "keys": [
+          "open *.(mp4|mov|webm)(N)"
+        ],
+        "description": "Abrir todos los vídeos de la carpeta"
+      },
+      {
+        "id": "term-finder-6",
+        "keys": [
+          "du -sh * | sort -h"
+        ],
+        "description": "Tamaño de cada cosa, de menor a mayor (du -sh . = carpeta actual)",
+        "tags": "espacio disco peso"
+      }
+    ]
+  },
+  {
+    "id": "term-discos",
+    "name": "Terminal (Mac) · Discos externos y 7-Zip",
+    "color": "#a855f7",
+    "icon": "icons/terminal.png",
+    "tags": "terminal consola shell zsh mac comando usb disco externo descomprimir zip",
+    "shortcuts": [
+      {
+        "id": "term-discos-1",
+        "keys": [
+          "ls /Volumes"
+        ],
+        "description": "Ver discos montados"
+      },
+      {
+        "id": "term-discos-2",
+        "keys": [
+          "cd \"/Volumes/Extreme SSD\""
+        ],
+        "description": "Entrar a un disco (comillas si hay espacios; Tab autocompleta)"
+      },
+      {
+        "id": "term-discos-3",
+        "keys": [
+          "brew install sevenzip"
+        ],
+        "description": "Instalar 7-Zip (el comando en Mac es 7zz)"
+      },
+      {
+        "id": "term-discos-4",
+        "keys": [
+          "7zz x archivo.7z"
+        ],
+        "description": "Descomprimir (pide contraseña si está cifrado)"
+      },
+      {
+        "id": "term-discos-5",
+        "keys": [
+          "7zz x archivo.7z -o\"/Volumes/MiBoveda\""
+        ],
+        "description": "Descomprimir en otra carpeta (sin espacio tras -o)"
+      }
+    ]
+  },
+  {
+    "id": "ghostty-paneles",
+    "name": "Ghostty · Paneles y pestañas (Mac / Linux)",
+    "color": "#f59e0b",
+    "icon": "icons/ghostty.png",
+    "tags": "ghostty terminal ventana split dividir",
+    "shortcuts": [
+      {
+        "id": "ghostty-paneles-1",
+        "keys": [
+          "Cmd+D"
+        ],
+        "description": "Panel a la derecha (Linux: Ctrl+Shift+O)",
+        "tags": "abrir nuevo vertical"
+      },
+      {
+        "id": "ghostty-paneles-2",
+        "keys": [
+          "Cmd+Shift+D"
+        ],
+        "description": "Panel abajo (Linux: Ctrl+Shift+E)",
+        "tags": "abrir nuevo horizontal"
+      },
+      {
+        "id": "ghostty-paneles-3",
+        "keys": [
+          "Cmd+Option+Flechas"
+        ],
+        "description": "Moverse entre paneles (Linux: Ctrl+Shift+Flechas)",
+        "tags": "navegar ir"
+      },
+      {
+        "id": "ghostty-paneles-4",
+        "keys": [
+          "Cmd+W"
+        ],
+        "description": "Cerrar panel (Linux: Ctrl+Shift+W)"
+      },
+      {
+        "id": "ghostty-paneles-5",
+        "keys": [
+          "Cmd+Shift+Enter"
+        ],
+        "description": "Maximizar / restaurar panel (Linux: Ctrl+Shift+Enter)"
+      },
+      {
+        "id": "ghostty-paneles-6",
+        "keys": [
+          "Cmd+T"
+        ],
+        "description": "Pestaña nueva",
+        "tags": "abrir nueva tab"
+      }
+    ]
+  },
+  {
+    "id": "chrome-atajos",
+    "name": "Chrome DevTools · Atajos",
+    "color": "#ef4444",
+    "icon": "icons/chrome.png",
+    "tags": "chrome navegador devtools web",
+    "shortcuts": [
+      {
+        "id": "chrome-atajos-1",
+        "keys": [
+          "Cmd+Option+I"
+        ],
+        "description": "Abrir DevTools (también F12)",
+        "tags": "abrir inspeccionar"
+      },
+      {
+        "id": "chrome-atajos-2",
+        "keys": [
+          "Cmd+Shift+R"
+        ],
+        "description": "Recarga forzada sin caché (Cmd+R normal)",
+        "tags": "refrescar recargar cache"
+      },
+      {
+        "id": "chrome-atajos-3",
+        "keys": [
+          "Cmd+Option+F"
+        ],
+        "description": "Buscar en todos los archivos (Sources); Cmd+F en uno"
+      },
+      {
+        "id": "chrome-atajos-4",
+        "keys": [
+          "allow pasting"
+        ],
+        "description": "Escribir a mano para desbloquear el pegado en consola (en español: permitir pegar)",
+        "tags": "pegar consola"
+      }
+    ]
+  },
+  {
+    "id": "chrome-consola",
+    "name": "Chrome DevTools · Snippets de consola",
+    "color": "#ef4444",
+    "icon": "icons/chrome.png",
+    "tags": "chrome navegador devtools web snippet javascript consola juego canvas webgl",
+    "shortcuts": [
+      {
+        "id": "chrome-consola-1",
+        "keys": [
+          "const c = document.querySelector('canvas'); c ? ((c.getContext('webgl2') || c.getContext('webgl')) ? 'WebGL' : 'Canvas 2D') : 'no hay canvas';"
+        ],
+        "description": "Saber si la web dibuja con WebGL o Canvas 2D"
+      },
+      {
+        "id": "chrome-consola-2",
+        "keys": [
+          "window.Phaser?.VERSION; window.PIXI?.VERSION; window.THREE?.REVISION"
+        ],
+        "description": "Detectar el motor del juego"
+      },
+      {
+        "id": "chrome-consola-3",
+        "keys": [
+          "document.querySelectorAll('canvas').length"
+        ],
+        "description": "Contar los canvas de la página"
+      },
+      {
+        "id": "chrome-consola-4",
+        "keys": [
+          "[...document.querySelectorAll('canvas')].map((c, i) => `${i}: ${c.width}x${c.height} ${(c.getContext('webgl2') || c.getContext('webgl')) ? 'WebGL' : '2D'} id=${c.id} class=${c.className}`)"
+        ],
+        "description": "Listar todos los canvas con tamaño y tipo"
+      }
+    ]
+  },
+  {
+    "id": "android-emulador",
+    "name": "Android · Emulador",
+    "color": "#84cc16",
+    "icon": "icons/android.png",
+    "tags": "android movil emulador",
+    "shortcuts": [
+      {
+        "id": "android-emulador-1",
+        "keys": [
+          "emulator -list-avds"
+        ],
+        "description": "Listar móviles virtuales",
+        "tags": "listar avd"
+      },
+      {
+        "id": "android-emulador-2",
+        "keys": [
+          "emulator -avd Medium_Phone"
+        ],
+        "description": "Arrancar con ventana",
+        "tags": "abrir nuevo ventana"
+      },
+      {
+        "id": "android-emulador-3",
+        "keys": [
+          "emulator -avd Pixel_9_Pro_Fold > /dev/null 2>&1 &"
+        ],
+        "description": "Arrancar el plegable en segundo plano",
+        "tags": "abrir nuevo plegable fold segundo plano"
+      },
+      {
+        "id": "android-emulador-4",
+        "keys": [
+          "emulator -avd Medium_Phone -no-snapshot-save -no-boot-anim -gpu host -memory 4096"
+        ],
+        "description": "Arranque rápido usando la GPU del Mac",
+        "tags": "abrir nuevo rapido gpu"
+      },
+      {
+        "id": "android-emulador-5",
+        "keys": [
+          "emulator -avd Medium_Phone -no-window"
+        ],
+        "description": "Arrancar sin ventana",
+        "tags": "abrir oculto"
+      },
+      {
+        "id": "android-emulador-6",
+        "keys": [
+          "emulator -avd Medium_Phone -wipe-data"
+        ],
+        "description": "Arrancar de fábrica",
+        "tags": "abrir reset fabrica borrar datos"
+      },
+      {
+        "id": "android-emulador-7",
+        "keys": [
+          "adb wait-for-device shell 'while [ \"$(getprop sys.boot_completed)\" != \"1\" ]; do sleep 1; done'; echo ready"
+        ],
+        "description": "Esperar a que termine de arrancar",
+        "tags": "esperar arranque"
+      },
+      {
+        "id": "android-emulador-8",
+        "keys": [
+          "adb emu fold / adb emu unfold"
+        ],
+        "description": "Plegar (pantalla exterior) / desplegar",
+        "tags": "plegable"
+      },
+      {
+        "id": "android-emulador-9",
+        "keys": [
+          "adb emu kill"
+        ],
+        "description": "Apagar el emulador",
+        "tags": "cerrar apagar"
+      },
+      {
+        "id": "android-emulador-10",
+        "keys": [
+          "avdmanager list avd"
+        ],
+        "description": "Listar AVD (create / delete avd -n Nombre para crear o borrar)"
+      },
+      {
+        "id": "android-emulador-11",
+        "keys": [
+          "sdkmanager --list_installed"
+        ],
+        "description": "Ver paquetes del SDK instalados"
+      }
+    ]
+  },
+  {
+    "id": "android-adb",
+    "name": "Android · adb",
+    "color": "#84cc16",
+    "icon": "icons/android.png",
+    "tags": "android movil emulador dispositivo",
+    "shortcuts": [
+      {
+        "id": "android-adb-1",
+        "keys": [
+          "adb devices -l"
+        ],
+        "description": "Dispositivos conectados"
+      },
+      {
+        "id": "android-adb-2",
+        "keys": [
+          "adb -e … / adb -d …"
+        ],
+        "description": "-e = emulador, -d = móvil real por USB"
+      },
+      {
+        "id": "android-adb-3",
+        "keys": [
+          "adb -s <serial> …"
+        ],
+        "description": "Elegir un dispositivo concreto"
+      },
+      {
+        "id": "android-adb-4",
+        "keys": [
+          "adb install -r app.apk"
+        ],
+        "description": "Instalar / actualizar manteniendo datos"
+      },
+      {
+        "id": "android-adb-5",
+        "keys": [
+          "adb uninstall <paquete>"
+        ],
+        "description": "Desinstalar (borra datos)"
+      },
+      {
+        "id": "android-adb-6",
+        "keys": [
+          "adb shell monkey -p <paquete> -c android.intent.category.LAUNCHER 1"
+        ],
+        "description": "Abrir la app como desde el icono",
+        "tags": "abrir app"
+      },
+      {
+        "id": "android-adb-7",
+        "keys": [
+          "adb shell am force-stop <paquete>"
+        ],
+        "description": "Cerrar la app",
+        "tags": "cerrar app"
+      },
+      {
+        "id": "android-adb-8",
+        "keys": [
+          "adb exec-out screencap -p > captura.png"
+        ],
+        "description": "Captura de pantalla",
+        "tags": "screenshot"
+      },
+      {
+        "id": "android-adb-9",
+        "keys": [
+          "adb shell screenrecord /sdcard/video.mp4"
+        ],
+        "description": "Grabar vídeo (luego adb pull /sdcard/video.mp4 .)"
+      },
+      {
+        "id": "android-adb-10",
+        "keys": [
+          "adb logcat | grep -i <texto>"
+        ],
+        "description": "Logs filtrados (adb logcat -c los limpia)",
+        "tags": "logs depurar debug"
+      },
+      {
+        "id": "android-adb-11",
+        "keys": [
+          "adb shell run-as <paquete> cat files/engine.log"
+        ],
+        "description": "Leer archivos internos de una app debug"
+      },
+      {
+        "id": "android-adb-12",
+        "keys": [
+          "adb push <archivo> /sdcard/Download/"
+        ],
+        "description": "Enviar archivo al móvil (adb pull <ruta> . para traerlo)"
+      },
+      {
+        "id": "android-adb-13",
+        "keys": [
+          "adb shell input tap X Y"
+        ],
+        "description": "Simular toque (también swipe y keyevent KEYCODE_BACK)",
+        "tags": "pulsar click"
+      },
+      {
+        "id": "android-adb-14",
+        "keys": [
+          "adb shell wm size"
+        ],
+        "description": "Resolución de pantalla"
+      },
+      {
+        "id": "android-adb-15",
+        "keys": [
+          "adb pair IP:PUERTO && adb connect IP:PUERTO"
+        ],
+        "description": "Depuración por Wi-Fi",
+        "tags": "wifi inalambrico conectar"
+      }
+    ]
+  },
+  {
+    "id": "ios-simctl",
+    "name": "iOS Simulador · simctl (necesita Xcode)",
+    "color": "#94a3b8",
+    "icon": "icons/apple.png",
+    "tags": "ios iphone apple simulador xcode",
+    "shortcuts": [
+      {
+        "id": "ios-simctl-1",
+        "keys": [
+          "sudo xcode-select -s /Applications/Xcode.app"
+        ],
+        "description": "Apuntar a Xcode tras instalarlo (una sola vez)"
+      },
+      {
+        "id": "ios-simctl-2",
+        "keys": [
+          "xcrun simctl list devices"
+        ],
+        "description": "Listar simuladores"
+      },
+      {
+        "id": "ios-simctl-3",
+        "keys": [
+          "xcrun simctl boot \"iPhone 17 Pro\" && open -a Simulator"
+        ],
+        "description": "Arrancar y mostrar la ventana",
+        "tags": "abrir ventana"
+      },
+      {
+        "id": "ios-simctl-4",
+        "keys": [
+          "xcrun simctl install booted MyApp.app"
+        ],
+        "description": "Instalar app (booted = el encendido)"
+      },
+      {
+        "id": "ios-simctl-5",
+        "keys": [
+          "xcrun simctl launch booted com.me.myapp"
+        ],
+        "description": "Abrir la app",
+        "tags": "abrir app"
+      },
+      {
+        "id": "ios-simctl-6",
+        "keys": [
+          "xcrun simctl io booted screenshot captura.png"
+        ],
+        "description": "Captura de pantalla"
+      },
+      {
+        "id": "ios-simctl-7",
+        "keys": [
+          "xcrun simctl spawn booted log stream"
+        ],
+        "description": "Ver logs"
+      },
+      {
+        "id": "ios-simctl-8",
+        "keys": [
+          "xcrun simctl shutdown booted"
+        ],
+        "description": "Apagar",
+        "tags": "cerrar apagar"
+      }
+    ]
+  },
+  {
+    "id": "cc-comandos",
+    "name": "Claude Code · Comandos y atajos",
+    "color": "#f97316",
+    "icon": "icons/claude.png",
+    "tags": "claude ia asistente",
+    "shortcuts": [
+      {
+        "id": "cc-comandos-1",
+        "keys": [
+          "/config"
+        ],
+        "description": "Ajustes (auto-compact, tema, modelo…)",
+        "tags": "ajustes configuracion"
+      },
+      {
+        "id": "cc-comandos-2",
+        "keys": [
+          "/context"
+        ],
+        "description": "Cuánto contexto lleva usado la conversación"
+      },
+      {
+        "id": "cc-comandos-3",
+        "keys": [
+          "/status"
+        ],
+        "description": "Estado de la sesión (versión, modelo, cuenta…)"
+      },
+      {
+        "id": "cc-comandos-4",
+        "keys": [
+          "/compact"
+        ],
+        "description": "Resumir la conversación ahora (/compact conserva X)",
+        "tags": "resumir contexto"
+      },
+      {
+        "id": "cc-comandos-5",
+        "keys": [
+          "/clear"
+        ],
+        "description": "Conversación nueva (las memorias se mantienen)",
+        "tags": "nueva conversacion limpiar"
+      },
+      {
+        "id": "cc-comandos-6",
+        "keys": [
+          "/memory"
+        ],
+        "description": "Ver / editar memorias y CLAUDE.md",
+        "tags": "memoria"
+      },
+      {
+        "id": "cc-comandos-7",
+        "keys": [
+          "/resume"
+        ],
+        "description": "Retomar una conversación anterior",
+        "tags": "abrir retomar conversacion historial"
+      },
+      {
+        "id": "cc-comandos-8",
+        "keys": [
+          "Shift+Tab"
+        ],
+        "description": "Cambiar modo de permisos (normal / aceptar ediciones / plan / auto)",
+        "tags": "permisos plan"
+      },
+      {
+        "id": "cc-comandos-9",
+        "keys": [
+          "! comando"
+        ],
+        "description": "Ejecutar tú mismo un comando de consola dentro de la sesión"
+      },
+      {
+        "id": "cc-comandos-10",
+        "keys": [
+          "Esc"
+        ],
+        "description": "Interrumpir a Claude (Esc Esc = volver a un mensaje anterior)",
+        "tags": "parar cancelar"
+      }
+    ]
+  }
+]
