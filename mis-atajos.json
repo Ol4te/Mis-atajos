@@ -319,6 +319,16 @@
           "{{car}}"
         ],
         "description": "Reemplaza solo la letra bajo el cursor sin entrar en insertar (botar → votar: rv)"
+      },
+      {
+        "id": "vim-cambiar-9",
+        "keys": [
+          "Space",
+          "r",
+          "t"
+        ],
+        "description": "Reemplazar la palabra bajo el cursor en todo el archivo (pregunta por la nueva)",
+        "tags": "reemplazar sustituir renombrar replace personalizado"
       }
     ]
   },
@@ -373,6 +383,102 @@
         ],
         "description": "Explorador de archivos",
         "tags": "arbol carpetas neo-tree abrir"
+      },
+      {
+        "id": "lazy-buscar-6",
+        "keys": [
+          "Space",
+          "f",
+          "g"
+        ],
+        "description": "Buscar texto en el proyecto (live grep de Telescope)",
+        "tags": "grep texto contenido telescope"
+      },
+      {
+        "id": "lazy-buscar-7",
+        "keys": [
+          "Space",
+          "f",
+          "d"
+        ],
+        "description": "Buscar archivos en el Escritorio",
+        "tags": "desktop escritorio telescope personalizado"
+      },
+      {
+        "id": "lazy-buscar-8",
+        "keys": [
+          "Space",
+          "f",
+          "a"
+        ],
+        "description": "Buscar en carpetas favoritas: Escritorio, Documentos, Descargas y config de LazyVim (con ocultos)",
+        "tags": "favoritos documents downloads descargas telescope personalizado"
+      },
+      {
+        "id": "lazy-buscar-9",
+        "keys": [
+          "Space",
+          "f",
+          "p"
+        ],
+        "description": "Buscar archivo entre tus plugins de LazyVim",
+        "tags": "plugins config telescope personalizado"
+      },
+      {
+        "id": "lazy-buscar-10",
+        "keys": [
+          "Space",
+          "t",
+          "o"
+        ],
+        "description": "Pestaña nueva y elegir el archivo a abrir",
+        "tags": "tab pestaña abrir telescope personalizado"
+      }
+    ]
+  },
+  {
+    "id": "lazy-explorar",
+    "name": "LazyVim / Vim · Explorar archivos",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor explorador explorer arbol tree carpetas",
+    "shortcuts": [
+      {
+        "id": "lazy-explorar-1",
+        "keys": [
+          "Space",
+          "f",
+          "l"
+        ],
+        "description": "Explorador abierto en la carpeta del archivo actual",
+        "tags": "snacks carpeta actual personalizado"
+      },
+      {
+        "id": "lazy-explorar-2",
+        "keys": [
+          "Space",
+          "o"
+        ],
+        "description": "Oil flotante: editar carpetas como si fueran texto (renombrar, mover, borrar)",
+        "tags": "oil flotante personalizado"
+      },
+      {
+        "id": "lazy-explorar-3",
+        "keys": [
+          "Space",
+          "m",
+          "f"
+        ],
+        "description": "Mini.files desde la carpeta de trabajo",
+        "tags": "minifiles mini personalizado"
+      },
+      {
+        "id": "lazy-explorar-4",
+        "keys": [
+          "Z"
+        ],
+        "description": "Dentro de Neo-tree: desplegar todas las carpetas",
+        "tags": "neo-tree neotree expandir abrir todo personalizado"
       }
     ]
   },
@@ -433,6 +539,66 @@
         ],
         "description": "Split vertical: nueva ventana a la derecha",
         "tags": "abrir nueva vertical derecha"
+      },
+      {
+        "id": "lazy-ventanas-6",
+        "keys": [
+          "Space",
+          "w",
+          "h",
+          "/",
+          "j",
+          "/",
+          "k",
+          "/",
+          "l"
+        ],
+        "description": "Ir a la ventana de la izquierda / abajo / arriba / derecha",
+        "tags": "navegar ir personalizado"
+      },
+      {
+        "id": "lazy-ventanas-7",
+        "keys": [
+          "Space",
+          "w",
+          "1",
+          "/",
+          "2"
+        ],
+        "description": "Ventana más estrecha / más ancha",
+        "tags": "redimensionar tamaño anchura personalizado"
+      },
+      {
+        "id": "lazy-ventanas-8",
+        "keys": [
+          "Space",
+          "w",
+          "3",
+          "/",
+          "4"
+        ],
+        "description": "Ventana más baja / más alta",
+        "tags": "redimensionar tamaño altura personalizado"
+      },
+      {
+        "id": "lazy-ventanas-9",
+        "keys": [
+          "Space",
+          "w",
+          "0"
+        ],
+        "description": "Igualar el tamaño de todas las ventanas",
+        "tags": "redimensionar igualar personalizado"
+      },
+      {
+        "id": "lazy-ventanas-10",
+        "keys": [
+          "Space",
+          "t",
+          "n"
+        ],
+        "description": "Pestaña nueva",
+        "tags": "tab pestaña nueva personalizado"
       }
     ]
   },
@@ -519,6 +685,26 @@
           "n"
         ],
         "description": "Historial de notificaciones / errores de Neovim"
+      },
+      {
+        "id": "lazy-diagnosticos-9",
+        "keys": [
+          "Space",
+          "c",
+          "y"
+        ],
+        "description": "Copiar como texto el error de la línea actual (personalizado)",
+        "tags": "copiar error linea diagnostico"
+      },
+      {
+        "id": "lazy-diagnosticos-10",
+        "keys": [
+          "Space",
+          "m",
+          "m"
+        ],
+        "description": "Historial de notificaciones con Telescope",
+        "tags": "notificaciones mensajes errores personalizado"
       }
     ]
   },
@@ -556,6 +742,14 @@
         ],
         "description": "Cierra la terminal y su proceso",
         "tags": "salir cerrar"
+      },
+      {
+        "id": "lazy-terminal-4",
+        "keys": [
+          "Ctrl+t"
+        ],
+        "description": "Abrir / cerrar la terminal flotante (también desde dentro de la terminal)",
+        "tags": "toggleterm abrir cerrar personalizado"
       }
     ]
   },
@@ -591,6 +785,73 @@
         ],
         "description": "Recargar el archivo actual (% = este archivo)",
         "tags": "recargar reload config"
+      },
+      {
+        "id": "lazy-config-4",
+        "keys": [
+          "Space",
+          "k",
+          "c"
+        ],
+        "description": "Editar keymaps.lua en una pestaña nueva",
+        "tags": "config keymaps atajos personalizado"
+      },
+      {
+        "id": "lazy-config-5",
+        "kind": "command",
+        "keys": [
+          ":BackupLazy"
+        ],
+        "description": "Copia de seguridad de la config de LazyVim en el Escritorio (con fecha)",
+        "tags": "backup copia seguridad personalizado"
+      },
+      {
+        "id": "lazy-config-6",
+        "kind": "command",
+        "keys": [
+          ":Openconfig"
+        ],
+        "description": "Abrir la carpeta de configuración de LazyVim en el Finder",
+        "tags": "finder config carpeta personalizado"
+      }
+    ]
+  },
+  {
+    "id": "lazy-proyectos",
+    "name": "LazyVim / Vim · Ejecutar proyectos (Java, web)",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor ejecutar run proyecto",
+    "shortcuts": [
+      {
+        "id": "lazy-proyectos-1",
+        "keys": [
+          "Space",
+          "j",
+          "j"
+        ],
+        "description": "Compilar y ejecutar el archivo Java actual (con paquetes, desde src/)",
+        "tags": "java javac compilar run personalizado"
+      },
+      {
+        "id": "lazy-proyectos-2",
+        "keys": [
+          "Space",
+          "j",
+          "p"
+        ],
+        "description": "Crear un proyecto Java nuevo en el Escritorio (pide nombre y clase)",
+        "tags": "java crear nuevo proyecto personalizado"
+      },
+      {
+        "id": "lazy-proyectos-3",
+        "keys": [
+          "Space",
+          "l",
+          "s"
+        ],
+        "description": "Arrancar Live Server en una terminal flotante (también :LiveServer)",
+        "tags": "live server web html servidor personalizado"
       }
     ]
   },
