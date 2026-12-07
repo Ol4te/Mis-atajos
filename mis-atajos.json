@@ -840,6 +840,22 @@
         "description": "Abrir un archivo con su app por defecto"
       },
       {
+        "id": "term-finder-7",
+        "kind": "command",
+        "keys": [
+          "open *.pdf"
+        ],
+        "description": "Abrir todos los PDF de la carpeta"
+      },
+      {
+        "id": "term-finder-8",
+        "kind": "command",
+        "keys": [
+          "open -a Preview {{archivo.pdf}}"
+        ],
+        "description": "Abrir un archivo con una app concreta (-a = elegir app; nombres con espacios entre comillas)"
+      },
+      {
         "id": "term-finder-4",
         "kind": "command",
         "keys": [
