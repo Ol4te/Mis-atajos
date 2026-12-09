@@ -333,6 +333,25 @@
     ]
   },
   {
+    "id": "vim-seleccionar",
+    "name": "LazyVim / Vim · Seleccionar (modo visual)",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor seleccionar seleccion visual marcar lineas",
+    "shortcuts": [
+      {
+        "id": "vim-seleccionar-1",
+        "keys": [
+          "V",
+          "j",
+          "k"
+        ],
+        "description": "Selecciona líneas enteras: V (mayúscula) y luego j / k para ampliar la selección hacia abajo / arriba",
+        "tags": "modo visual linea"
+      }
+    ]
+  },
+  {
     "id": "lazy-buscar",
     "name": "LazyVim / Vim · Buscar (picker)",
     "color": "#22c55e",
