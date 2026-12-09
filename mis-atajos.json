@@ -1089,6 +1089,33 @@
     ]
   },
   {
+    "id": "term-cheatsheet-app",
+    "name": "Terminal (Mac) · Mi app Cheatsheet (compilar e instalar)",
+    "color": "#a855f7",
+    "icon": "icons/terminal.png",
+    "tags": "terminal consola shell zsh mac comando swift app cheatsheet build compilar",
+    "shortcuts": [
+      {
+        "id": "term-cheatsheet-app-1",
+        "kind": "command",
+        "keys": [
+          "./build.sh run"
+        ],
+        "description": "Compila y abre la versión de prueba (build/); cierra antes la que esté abierta, sin tocar la instalada",
+        "tags": "probar beta abrir ejecutar"
+      },
+      {
+        "id": "term-cheatsheet-app-2",
+        "kind": "command",
+        "keys": [
+          "./build.sh install"
+        ],
+        "description": "Compila, la copia a /Applications (sustituye a la instalada) y la abre",
+        "tags": "instalar aplicaciones actualizar"
+      }
+    ]
+  },
+  {
     "id": "term-finder",
     "name": "Terminal (Mac) · Carpetas y Finder",
     "color": "#a855f7",
