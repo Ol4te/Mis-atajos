@@ -1402,6 +1402,23 @@
     ]
   },
   {
+    "id": "chrome-media-extraction",
+    "name": "Chrome · Media Extraction (mi extensión)",
+    "color": "#ef4444",
+    "icon": "icons/chrome.png",
+    "tags": "chrome navegador extension extensión x twitter descargar imagenes imágenes videos vídeos media galería",
+    "shortcuts": [
+      {
+        "id": "chrome-media-extraction-1",
+        "keys": [
+          "Ctrl+Shift+M"
+        ],
+        "description": "Abrir la galería de imágenes y vídeos de la pestaña de X para elegir y descargar (Esc cierra)",
+        "tags": "descargar galeria galería x twitter"
+      }
+    ]
+  },
+  {
     "id": "android-emulador",
     "name": "Android · Emulador",
     "color": "#84cc16",
