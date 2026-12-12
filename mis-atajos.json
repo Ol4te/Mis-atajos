@@ -1847,5 +1847,122 @@
         "tags": "parar cancelar"
       }
     ]
+  },
+  {
+    "id": "cc-review",
+    "name": "Claude Code · Code review",
+    "color": "#f97316",
+    "icon": "icons/claude.png",
+    "tags": "claude ia asistente review revision codigo bugs",
+    "shortcuts": [
+      {
+        "id": "cc-review-1",
+        "kind": "command",
+        "keys": [
+          "/code-review"
+        ],
+        "description": "Revisa los cambios actuales buscando bugs (usa el último nivel que escribiste)",
+        "tags": "revision bugs diff"
+      },
+      {
+        "id": "cc-review-2",
+        "kind": "command",
+        "keys": [
+          "/code-review {{nivel}}"
+        ],
+        "description": "Revisión con el nivel de esfuerzo que elijas: low / medium / high / xhigh / max (max solo si de verdad lo quieres, es el más caro)",
+        "tags": "nivel esfuerzo"
+      },
+      {
+        "id": "cc-review-3",
+        "kind": "command",
+        "keys": [
+          "/code-review {{nivel}} {{nº PR / rama / ruta}}"
+        ],
+        "description": "Revisar una PR, una rama o una carpeta/archivo concreto",
+        "tags": "pr rama archivo"
+      },
+      {
+        "id": "cc-review-4",
+        "kind": "command",
+        "keys": [
+          "/code-review --fix"
+        ],
+        "description": "Revisa y además aplica los arreglos en tus archivos",
+        "tags": "arreglar aplicar"
+      },
+      {
+        "id": "cc-review-5",
+        "kind": "command",
+        "keys": [
+          "/code-review --comment"
+        ],
+        "description": "Publica lo que encuentre como comentarios en la PR",
+        "tags": "comentarios github pr"
+      },
+      {
+        "id": "cc-review-6",
+        "kind": "command",
+        "keys": [
+          "/code-review --max-findings {{n}}"
+        ],
+        "description": "Máximo de problemas a mostrar (all = todos, default = vuelve al valor normal; se queda guardado)",
+        "tags": "limite numero"
+      },
+      {
+        "id": "cc-review-7",
+        "kind": "command",
+        "keys": [
+          "/code-review --include-nits"
+        ],
+        "description": "Incluir también detalles menores (por defecto se omiten)",
+        "tags": "detalles menores"
+      },
+      {
+        "id": "cc-review-8",
+        "kind": "command",
+        "keys": [
+          "/code-review --include-pre-existing"
+        ],
+        "description": "Incluir también bugs que ya estaban antes de tu cambio",
+        "tags": "antiguos existentes"
+      },
+      {
+        "id": "cc-review-9",
+        "kind": "command",
+        "keys": [
+          "/code-review ultra"
+        ],
+        "description": "Revisión a fondo con varios agentes en la nube (de pago). Revisa tu rama local y necesita un repo git",
+        "tags": "nube agentes profunda"
+      },
+      {
+        "id": "cc-review-10",
+        "kind": "command",
+        "keys": [
+          "/code-review ultra {{nº PR}} --post"
+        ],
+        "description": "Revisión ultra de una PR de GitHub que publica el resultado como un comentario en ella (--no-post quita esa opción)",
+        "tags": "nube github pr publicar"
+      },
+      {
+        "id": "cc-review-11",
+        "kind": "command",
+        "keys": [
+          "/simplify"
+        ],
+        "description": "Revisa tus cambios para limpiarlos y simplificarlos y aplica los arreglos (no busca bugs)",
+        "tags": "limpiar simplificar calidad"
+      },
+      {
+        "id": "cc-review-12",
+        "kind": "command",
+        "keys": [
+          "/security-review"
+        ],
+        "description": "Revisión de seguridad de los cambios pendientes de la rama",
+        "tags": "seguridad"
+      }
+    ]
   }
 ]
