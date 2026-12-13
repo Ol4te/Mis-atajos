@@ -1343,6 +1343,24 @@
         ],
         "description": "Pestaña nueva",
         "tags": "abrir nueva tab"
+      },
+      {
+        "id": "ghostty-paneles-7",
+        "keys": [
+          "Cmd+Shift+]",
+          "/",
+          "Cmd+Shift+["
+        ],
+        "description": "Pestaña siguiente / anterior (Linux: Ctrl+Tab / Ctrl+Shift+Tab)",
+        "tags": "tab cambiar alternar"
+      },
+      {
+        "id": "ghostty-paneles-8",
+        "keys": [
+          "Cmd+1…9"
+        ],
+        "description": "Ir directamente a la pestaña N (Linux: Alt+1…9)",
+        "tags": "tab cambiar número"
       }
     ]
   },
