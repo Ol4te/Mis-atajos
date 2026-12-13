@@ -1186,6 +1186,33 @@
         ],
         "description": "Tamaño de cada cosa, de menor a mayor (du -sh . = carpeta actual)",
         "tags": "espacio disco peso"
+      },
+      {
+        "id": "term-finder-9",
+        "kind": "command",
+        "keys": [
+          "ls -a"
+        ],
+        "description": "Ver también los archivos ocultos (los que empiezan por .), incluidos . y ..",
+        "tags": "ocultos hidden listar archivos dotfiles"
+      },
+      {
+        "id": "term-finder-10",
+        "kind": "command",
+        "keys": [
+          "ls -A"
+        ],
+        "description": "Ver ocultos pero sin . y ..",
+        "tags": "ocultos hidden listar archivos dotfiles"
+      },
+      {
+        "id": "term-finder-11",
+        "kind": "command",
+        "keys": [
+          "ls -la"
+        ],
+        "description": "Lista detallada (permisos, tamaño, fecha) con los ocultos incluidos",
+        "tags": "ocultos hidden listar archivos dotfiles"
       }
     ]
   },
