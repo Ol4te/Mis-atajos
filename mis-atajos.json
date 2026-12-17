@@ -490,14 +490,335 @@
         ],
         "description": "Mini.files desde la carpeta de trabajo",
         "tags": "minifiles mini personalizado"
+      }
+    ]
+  },
+  {
+    "id": "lazy-neotree",
+    "name": "LazyVim / Vim · Neo-tree (explorador, Space e)",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim neotree neo-tree explorador arbol archivos carpetas",
+    "shortcuts": [
+      {
+        "id": "lazy-neotree-1",
+        "kind": "keys",
+        "keys": [
+          "a"
+        ],
+        "description": "Añadir (add) archivo. Termina el nombre en / para crear carpeta (también rutas: dir/sub/archivo)",
+        "tags": "crear nuevo archivo"
       },
       {
-        "id": "lazy-explorar-4",
+        "id": "lazy-neotree-2",
+        "kind": "keys",
+        "keys": [
+          "A"
+        ],
+        "description": "Añadir carpeta",
+        "tags": "crear nueva carpeta directorio"
+      },
+      {
+        "id": "lazy-neotree-3",
+        "kind": "keys",
+        "keys": [
+          "d"
+        ],
+        "description": "Borrar (delete) archivo o carpeta",
+        "tags": "eliminar"
+      },
+      {
+        "id": "lazy-neotree-4",
+        "kind": "keys",
+        "keys": [
+          "r"
+        ],
+        "description": "Renombrar (rename)",
+        "tags": "nombre"
+      },
+      {
+        "id": "lazy-neotree-5",
+        "kind": "keys",
+        "keys": [
+          "b"
+        ],
+        "description": "Renombrar solo el nombre, sin la extensión (basename)",
+        "tags": "nombre"
+      },
+      {
+        "id": "lazy-neotree-6",
+        "kind": "keys",
+        "keys": [
+          "c"
+        ],
+        "description": "Copiar a otra ruta (pregunta el destino)",
+        "tags": "duplicar"
+      },
+      {
+        "id": "lazy-neotree-7",
+        "kind": "keys",
+        "keys": [
+          "m"
+        ],
+        "description": "Mover a otra ruta (pregunta el destino)",
+        "tags": "mover"
+      },
+      {
+        "id": "lazy-neotree-8",
+        "kind": "keys",
+        "keys": [
+          "y"
+        ],
+        "description": "Copiar al portapapeles de Neo-tree (yank)",
+        "tags": "copiar"
+      },
+      {
+        "id": "lazy-neotree-9",
+        "kind": "keys",
+        "keys": [
+          "x"
+        ],
+        "description": "Cortar al portapapeles de Neo-tree",
+        "tags": "cortar"
+      },
+      {
+        "id": "lazy-neotree-10",
+        "kind": "keys",
+        "keys": [
+          "p"
+        ],
+        "description": "Pegar lo copiado/cortado en la carpeta actual",
+        "tags": "pegar"
+      },
+      {
+        "id": "lazy-neotree-11",
+        "kind": "keys",
+        "keys": [
+          "Enter"
+        ],
+        "description": "Abrir archivo / desplegar carpeta"
+      },
+      {
+        "id": "lazy-neotree-12",
+        "kind": "keys",
+        "keys": [
+          "Space"
+        ],
+        "description": "Desplegar / plegar la carpeta (toggle)"
+      },
+      {
+        "id": "lazy-neotree-13",
+        "kind": "keys",
+        "keys": [
+          "C"
+        ],
+        "description": "Plegar la carpeta actual (close)"
+      },
+      {
+        "id": "lazy-neotree-14",
+        "kind": "keys",
+        "keys": [
+          "z"
+        ],
+        "description": "Plegar todas las carpetas"
+      },
+      {
+        "id": "lazy-neotree-15",
+        "kind": "keys",
         "keys": [
           "Z"
         ],
-        "description": "Dentro de Neo-tree: desplegar todas las carpetas",
-        "tags": "neo-tree neotree expandir abrir todo personalizado"
+        "description": "Desplegar todas las carpetas (personalizado)"
+      },
+      {
+        "id": "lazy-neotree-16",
+        "kind": "keys",
+        "keys": [
+          "s"
+        ],
+        "description": "Abrir en split vertical"
+      },
+      {
+        "id": "lazy-neotree-17",
+        "kind": "keys",
+        "keys": [
+          "S"
+        ],
+        "description": "Abrir en split horizontal"
+      },
+      {
+        "id": "lazy-neotree-18",
+        "kind": "keys",
+        "keys": [
+          "t"
+        ],
+        "description": "Abrir en pestaña nueva"
+      },
+      {
+        "id": "lazy-neotree-19",
+        "kind": "keys",
+        "keys": [
+          "w"
+        ],
+        "description": "Abrir eligiendo la ventana (window picker)"
+      },
+      {
+        "id": "lazy-neotree-20",
+        "kind": "keys",
+        "keys": [
+          "P"
+        ],
+        "description": "Vista previa flotante (abrir/cerrar)",
+        "tags": "preview"
+      },
+      {
+        "id": "lazy-neotree-21",
+        "kind": "keys",
+        "keys": [
+          "l"
+        ],
+        "description": "Saltar dentro de la vista previa",
+        "tags": "preview"
+      },
+      {
+        "id": "lazy-neotree-22",
+        "kind": "keys",
+        "keys": [
+          "Backspace"
+        ],
+        "description": "Subir a la carpeta padre",
+        "tags": "atras"
+      },
+      {
+        "id": "lazy-neotree-23",
+        "kind": "keys",
+        "keys": [
+          "."
+        ],
+        "description": "Hacer raíz la carpeta bajo el cursor",
+        "tags": "root"
+      },
+      {
+        "id": "lazy-neotree-24",
+        "kind": "keys",
+        "keys": [
+          "H"
+        ],
+        "description": "Mostrar / ocultar archivos ocultos",
+        "tags": "ocultos dotfiles"
+      },
+      {
+        "id": "lazy-neotree-25",
+        "kind": "keys",
+        "keys": [
+          "/"
+        ],
+        "description": "Buscar mientras escribes (fuzzy finder)",
+        "tags": "buscar filtrar"
+      },
+      {
+        "id": "lazy-neotree-26",
+        "kind": "keys",
+        "keys": [
+          "D"
+        ],
+        "description": "Buscar solo carpetas (fuzzy)",
+        "tags": "buscar directorio"
+      },
+      {
+        "id": "lazy-neotree-27",
+        "kind": "keys",
+        "keys": [
+          "f"
+        ],
+        "description": "Filtrar al pulsar Enter",
+        "tags": "buscar filtrar"
+      },
+      {
+        "id": "lazy-neotree-28",
+        "kind": "keys",
+        "keys": [
+          "Ctrl+x"
+        ],
+        "description": "Quitar el filtro",
+        "tags": "limpiar filtro"
+      },
+      {
+        "id": "lazy-neotree-29",
+        "kind": "keys",
+        "keys": [
+          "R"
+        ],
+        "description": "Refrescar el árbol",
+        "tags": "recargar"
+      },
+      {
+        "id": "lazy-neotree-30",
+        "kind": "keys",
+        "keys": [
+          "i"
+        ],
+        "description": "Detalles del archivo (tamaño, fechas)",
+        "tags": "info"
+      },
+      {
+        "id": "lazy-neotree-31",
+        "kind": "keys",
+        "keys": [
+          "o"
+        ],
+        "description": "Ordenar por… (luego c/d/g/m/n/s/t)",
+        "tags": "ordenar"
+      },
+      {
+        "id": "lazy-neotree-32",
+        "kind": "keys",
+        "keys": [
+          "]",
+          "g",
+          "/",
+          "[",
+          "g"
+        ],
+        "description": "Siguiente / anterior cambio de git",
+        "tags": "git"
+      },
+      {
+        "id": "lazy-neotree-33",
+        "kind": "keys",
+        "keys": [
+          "<",
+          "/",
+          ">"
+        ],
+        "description": "Fuente anterior / siguiente (archivos, buffers, git)",
+        "tags": "fuentes"
+      },
+      {
+        "id": "lazy-neotree-34",
+        "kind": "keys",
+        "keys": [
+          "e"
+        ],
+        "description": "Ajustar ancho automático"
+      },
+      {
+        "id": "lazy-neotree-35",
+        "kind": "keys",
+        "keys": [
+          "?"
+        ],
+        "description": "Ver todas las teclas (ayuda)",
+        "tags": "ayuda"
+      },
+      {
+        "id": "lazy-neotree-36",
+        "kind": "keys",
+        "keys": [
+          "q"
+        ],
+        "description": "Cerrar Neo-tree",
+        "tags": "salir"
       }
     ]
   },
@@ -703,7 +1024,7 @@
           "Space",
           "n"
         ],
-        "description": "Historial de notificaciones / errores de Neovim"
+        "description": "Historial de notificaciones: lo más parecido a una pestaña donde se guardan los mensajes"
       },
       {
         "id": "lazy-diagnosticos-9",
@@ -724,6 +1045,39 @@
         ],
         "description": "Historial de notificaciones con Telescope",
         "tags": "notificaciones mensajes errores personalizado"
+      },
+      {
+        "id": "lazy-diagnosticos-11",
+        "kind": "keys",
+        "keys": [
+          "Space",
+          "s",
+          "n",
+          "l"
+        ],
+        "description": "Ver el último mensaje completo (s = search, n = noice, l = last)",
+        "tags": "noice mensaje ultimo notificacion"
+      },
+      {
+        "id": "lazy-diagnosticos-12",
+        "kind": "keys",
+        "keys": [
+          "Space",
+          "s",
+          "n",
+          "h"
+        ],
+        "description": "Historial de noice: todos los mensajes",
+        "tags": "noice mensajes historial notificaciones"
+      },
+      {
+        "id": "lazy-diagnosticos-13",
+        "kind": "command",
+        "keys": [
+          ":messages"
+        ],
+        "description": "Mensajes de Vim (clásico): funciona en cualquier Neovim, con o sin LazyVim",
+        "tags": "mensajes historial errores"
       }
     ]
   },
@@ -832,6 +1186,73 @@
         ],
         "description": "Abrir la carpeta de configuración de LazyVim en el Finder",
         "tags": "finder config carpeta personalizado"
+      },
+      {
+        "id": "lazy-config-7",
+        "kind": "command",
+        "keys": [
+          ":pwd"
+        ],
+        "description": "Dime en qué carpeta estoy (print working directory). En LazyVim suele ser la del proyecto",
+        "tags": "carpeta directorio donde estoy"
+      },
+      {
+        "id": "lazy-config-8",
+        "kind": "command",
+        "keys": [
+          ":e {{archivo}}"
+        ],
+        "description": "Abrir archivo (edit). Si no existe da un buffer vacío con ese nombre: no se crea en disco hasta guardar",
+        "tags": "abrir crear archivo nuevo edit"
+      },
+      {
+        "id": "lazy-config-9",
+        "kind": "command",
+        "keys": [
+          ":w"
+        ],
+        "description": "Guardar el archivo (write). Si era nuevo, aquí se crea en el disco",
+        "tags": "guardar write"
+      }
+    ]
+  },
+  {
+    "id": "lazy-recetas",
+    "name": "LazyVim / Vim · Recetas (pasos encadenados)",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor pasos receta como",
+    "shortcuts": [
+      {
+        "id": "lazy-recetas-1",
+        "kind": "keys",
+        "keys": [
+          "Esc",
+          "→",
+          ":pwd",
+          "→",
+          ":e {{archivo}}",
+          "→",
+          ":w"
+        ],
+        "description": "Crear archivo #1 (con comandos :): comprobar carpeta, abrir el buffer nuevo y guardarlo",
+        "tags": "crear archivo nuevo"
+      },
+      {
+        "id": "lazy-recetas-2",
+        "kind": "keys",
+        "keys": [
+          "Space",
+          "e",
+          "→",
+          "a",
+          "→",
+          "{{nombre}}",
+          "→",
+          "Enter"
+        ],
+        "description": "Crear archivo #2 (desde Neo-tree): ponte en la carpeta y añade. Termina en / para crear carpeta",
+        "tags": "crear archivo carpeta nuevo"
       }
     ]
   },
