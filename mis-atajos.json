@@ -1813,6 +1813,95 @@
     ]
   },
   {
+    "id": "git-basico",
+    "name": "Git · Básico (guardar y subir)",
+    "color": "#f05033",
+    "tags": "git github repositorio repo guardar subir commit push",
+    "shortcuts": [
+      {
+        "id": "git-basico-1",
+        "kind": "command",
+        "keys": [
+          "git init {{nombre-proyecto}}"
+        ],
+        "description": "Crear un repositorio nuevo (crea la carpeta). Sin nombre: lo crea en la carpeta actual",
+        "tags": "iniciar empezar nuevo crear"
+      },
+      {
+        "id": "git-basico-2",
+        "kind": "command",
+        "keys": [
+          "git status"
+        ],
+        "description": "Ver qué archivos cambiaron y cuáles están listos para guardar",
+        "tags": "estado cambios ver"
+      },
+      {
+        "id": "git-basico-3",
+        "kind": "command",
+        "keys": [
+          "git add ."
+        ],
+        "description": "Preparar todos los cambios para el próximo commit",
+        "tags": "añadir preparar staging todo"
+      },
+      {
+        "id": "git-basico-4",
+        "kind": "command",
+        "keys": [
+          "git commit -m \"{{mensaje}}\""
+        ],
+        "description": "Guardar los cambios preparados con un mensaje",
+        "tags": "guardar cambios confirmar"
+      },
+      {
+        "id": "git-basico-5",
+        "kind": "command",
+        "keys": [
+          "git remote add origin {{https://github.com/Ol4te/repo.git}}"
+        ],
+        "description": "Conectar el repo local con uno de GitHub (solo la primera vez)",
+        "tags": "conectar github vincular"
+      },
+      {
+        "id": "git-basico-6",
+        "kind": "command",
+        "keys": [
+          "git push -u origin main"
+        ],
+        "description": "Primera subida a GitHub (luego basta con git push)",
+        "tags": "subir github primera vez"
+      },
+      {
+        "id": "git-basico-7",
+        "kind": "command",
+        "keys": [
+          "git push"
+        ],
+        "description": "Subir los commits a GitHub",
+        "tags": "subir github enviar"
+      },
+      {
+        "id": "git-basico-8",
+        "kind": "command",
+        "keys": [
+          "git pull"
+        ],
+        "description": "Bajar los cambios de GitHub y juntarlos con los tuyos",
+        "tags": "bajar actualizar descargar"
+      },
+      {
+        "id": "git-basico-9",
+        "kind": "command",
+        "keys": [
+          "git log --oneline"
+        ],
+        "description": "Ver el historial de commits (uno por línea)",
+        "tags": "historial ver commits"
+      }
+    ]
+  },
+  {
     "id": "ghostty-paneles",
     "name": "Ghostty · Paneles y pestañas (Mac / Linux)",
     "color": "#f59e0b",
