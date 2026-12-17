@@ -1217,6 +1217,106 @@
     ]
   },
   {
+    "id": "lazy-corrector",
+    "name": "LazyVim / Vim · Corrector ortográfico",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor corrector ortografia spell",
+    "shortcuts": [
+      {
+        "id": "lazy-corrector-1",
+        "kind": "command",
+        "keys": [
+          ":set nospell"
+        ],
+        "description": "Desactivar el corrector (quita los subrayados)",
+        "tags": "apagar quitar"
+      },
+      {
+        "id": "lazy-corrector-2",
+        "kind": "command",
+        "keys": [
+          ":set spell"
+        ],
+        "description": "Activar el corrector",
+        "tags": "encender"
+      },
+      {
+        "id": "lazy-corrector-3",
+        "kind": "command",
+        "keys": [
+          ":set spelllang=es,en"
+        ],
+        "description": "Corregir en español e inglés a la vez",
+        "tags": "idioma"
+      },
+      {
+        "id": "lazy-corrector-4",
+        "kind": "keys",
+        "keys": [
+          "Space",
+          "u",
+          "s"
+        ],
+        "description": "Activar / desactivar el corrector (toggle de LazyVim)"
+      }
+    ]
+  },
+  {
+    "id": "lazy-markdown",
+    "name": "LazyVim / Vim · Markdown (plegar secciones)",
+    "color": "#22c55e",
+    "icon": "icons/vim.png",
+    "tags": "lazy lazyvim nvim neovim vim editor markdown md plegar desplegar fold secciones org",
+    "shortcuts": [
+      {
+        "id": "lazy-markdown-1",
+        "kind": "keys",
+        "keys": [
+          "z",
+          "a"
+        ],
+        "description": "Plegar / desplegar la sección donde está el cursor (el Tab de Org)"
+      },
+      {
+        "id": "lazy-markdown-2",
+        "kind": "keys",
+        "keys": [
+          "z",
+          "c"
+        ],
+        "description": "Cerrar (close) la sección"
+      },
+      {
+        "id": "lazy-markdown-3",
+        "kind": "keys",
+        "keys": [
+          "z",
+          "o"
+        ],
+        "description": "Abrir (open) la sección"
+      },
+      {
+        "id": "lazy-markdown-4",
+        "kind": "keys",
+        "keys": [
+          "z",
+          "M"
+        ],
+        "description": "Cerrar todo el archivo"
+      },
+      {
+        "id": "lazy-markdown-5",
+        "kind": "keys",
+        "keys": [
+          "z",
+          "R"
+        ],
+        "description": "Abrir todo el archivo"
+      }
+    ]
+  },
+  {
     "id": "lazy-recetas",
     "name": "LazyVim / Vim · Recetas (pasos encadenados)",
     "color": "#22c55e",
