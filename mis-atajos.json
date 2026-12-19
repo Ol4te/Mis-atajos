@@ -1787,6 +1787,33 @@
     ]
   },
   {
+    "id": "mac-pantalla",
+    "name": "macOS · Grabar la pantalla",
+    "color": "#64748b",
+    "icon": "icons/apple.png",
+    "tags": "mac macos pantalla grabar grabación vídeo video record screen obs captura",
+    "shortcuts": [
+      {
+        "id": "mac-pantalla-1",
+        "kind": "keys",
+        "keys": [
+          "Cmd+Shift+5"
+        ],
+        "description": "Barra de capturas: grabar toda la pantalla o una zona (y elegir dónde se guarda en Opciones)",
+        "tags": "grabar vídeo record"
+      },
+      {
+        "id": "mac-pantalla-2",
+        "kind": "keys",
+        "keys": [
+          "Cmd+Ctrl+Esc"
+        ],
+        "description": "Parar la grabación (o clic en el botón ■ de la barra de menús)",
+        "tags": "detener stop"
+      }
+    ]
+  },
+  {
     "id": "git-clonar",
     "name": "Git · Clonar y submódulos",
     "color": "#f05033",
