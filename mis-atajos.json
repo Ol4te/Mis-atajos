@@ -1520,6 +1520,59 @@
     ]
   },
   {
+    "id": "doom-org",
+    "name": "Doom Emacs · Org mode (esquemas plegables y notas)",
+    "color": "#7f5ab6",
+    "tags": "doom emacs org orgmode markdown editar texto notas esquema outline plegar titulos",
+    "shortcuts": [
+      {
+        "id": "doom-org-1",
+        "kind": "command",
+        "keys": [
+          "* {{Título}}"
+        ],
+        "description": "Crear un título al principio de la línea: * nivel 1, ** nivel 2, *** nivel 3… Cada título es una sección que se puede plegar",
+        "tags": "titulo encabezado heading asteriscos nivel"
+      },
+      {
+        "id": "doom-org-2",
+        "kind": "keys",
+        "keys": [
+          "Tab"
+        ],
+        "description": "Plegar / desplegar la sección donde está el cursor (con todo lo que tiene dentro)",
+        "tags": "plegar desplegar fold seccion"
+      },
+      {
+        "id": "doom-org-3",
+        "kind": "keys",
+        "keys": [
+          "Shift+Tab"
+        ],
+        "description": "Plegar / desplegar todo el archivo (va rotando: solo títulos → índice → todo)",
+        "tags": "plegar todo esquema indice"
+      },
+      {
+        "id": "doom-org-4",
+        "kind": "keys",
+        "keys": [
+          "Option+Enter"
+        ],
+        "description": "Nuevo título o elemento de lista del mismo nivel (M-Enter en Emacs)",
+        "tags": "nuevo titulo lista item"
+      },
+      {
+        "id": "doom-org-5",
+        "kind": "keys",
+        "keys": [
+          "t"
+        ],
+        "description": "Cambiar el estado TODO → DONE (modo normal, con el cursor en el título)",
+        "tags": "tarea todo done hecho estado"
+      }
+    ]
+  },
+  {
     "id": "tmux-ventanas",
     "name": "tmux · Ventanas",
     "color": "#3b82f6",
