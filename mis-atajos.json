@@ -1449,6 +1449,77 @@
     ]
   },
   {
+    "id": "doom-vterm",
+    "name": "Doom Emacs · vterm (terminal)",
+    "color": "#7f5ab6",
+    "tags": "doom emacs vterm consola shell terminal popup",
+    "shortcuts": [
+      {
+        "id": "doom-vterm-1",
+        "kind": "keys",
+        "keys": [
+          "Space",
+          "o",
+          "t"
+        ],
+        "description": "Abrir / esconder la terminal popup (toggle). El proceso sigue vivo al esconderla",
+        "tags": "abrir ocultar cerrar toggle"
+      },
+      {
+        "id": "doom-vterm-2",
+        "kind": "keys",
+        "keys": [
+          "Space",
+          "o",
+          "T"
+        ],
+        "description": "Abrir vterm en la ventana actual (no popup)",
+        "tags": "abrir ventana completa"
+      },
+      {
+        "id": "doom-vterm-3",
+        "kind": "keys",
+        "keys": [
+          "Esc",
+          "→",
+          "Space",
+          "o",
+          "t"
+        ],
+        "description": "Esconderla desde dentro: vterm empieza en modo insertar, así que primero Esc (Space solo va en modo normal)",
+        "tags": "ocultar insertar normal"
+      },
+      {
+        "id": "doom-vterm-4",
+        "kind": "keys",
+        "keys": [
+          "Ctrl+`"
+        ],
+        "description": "Mostrar / esconder el último popup (funciona también en modo insertar)",
+        "tags": "ocultar popup toggle"
+      },
+      {
+        "id": "doom-vterm-5",
+        "kind": "keys",
+        "keys": [
+          "Ctrl+w",
+          "c"
+        ],
+        "description": "Cerrar la ventana (modo normal); la terminal sigue viva en segundo plano",
+        "tags": "cerrar ventana segundo plano"
+      },
+      {
+        "id": "doom-vterm-6",
+        "kind": "command",
+        "keys": [
+          "exit"
+        ],
+        "description": "Cerrar la terminal y su proceso del todo",
+        "tags": "salir cerrar"
+      }
+    ]
+  },
+  {
     "id": "tmux-ventanas",
     "name": "tmux · Ventanas",
     "color": "#3b82f6",
